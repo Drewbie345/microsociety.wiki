@@ -3,7 +3,7 @@ Welcome to the microsociety wiki!
 I like what's developing here!
 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 
-I forwarding this as pseudo code to you as the basis for a transaction test for a valid debit card transaction. 
+I'm forwarding this as pseudo code to you as the basis for a transaction test for a valid debit card transaction. 
 
 The following test was under development inside of google spreadsheets(old version)to check whether or not a debit card transaction occurred within a permissible time window. Valid transactions need to occur between 2:45 and 3:40 on Tuesday-Thursday, Oz Days.  This did not test for date, only time.
 Using the transaction timestamp(D5), this extracted the hour and minute numerical value , added them together, and tested whether they occurred between 885 ($b$3)and 935 ($b$4), that correspond to 2:45 and 3:35 on any given day and inserted an appropriate flag( a color coded cell with a message)
