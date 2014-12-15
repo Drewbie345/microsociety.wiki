@@ -9,3 +9,6 @@ The following test was under development inside of google spreadsheets(old versi
 Using the transaction timestamp(D5), this extracted the hour and minute numerical value , added them together, and tested whether they occurred between 885 ($b$3)and 935 ($b$4), that correspond to 2:45 and 3:35 on any given day and inserted an appropriate flag( a color coded cell with a message)
 
 =iferror(if((hour(D5)*60+minute(D5)>=$B$3)*(hour(D5)*60+minute(D5)<=B$4),$C$4,$C$3),"")
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
