@@ -12,3 +12,12 @@ Using the transaction timestamp(D5), this extracted the hour and minute numerica
 
 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 
+The kids enjoyed watching me use this on Friday. We plan to have the disney business look at this this week (especially with all the disney characters in it.)
+
+They also noticed a couple things":  It lOOKS LIKE Mollie got carried away and over drew her card.. It went from debit to credit card with a negative balance, without stopping the transaction which the kids that might be a good idea. Once  the database is fully set up, I told them it shouldn't be too difficult to drop an appropriate test into the "shopping cart"ahead of the 
+"submit" or "transaction was successful" call or action.
+
+
+
+
+
