@@ -17,6 +17,10 @@ The kids enjoyed watching me use this on Friday. We plan to have the disney busi
 They also noticed a couple things":  It lOOKS LIKE Mollie got carried away and over drew her card.. It went from debit to credit card with a negative balance, without stopping the transaction which the kids that might be a good idea. Once  the database is fully set up, I told them it shouldn't be too difficult to drop an appropriate test into the "shopping cart"ahead of the 
 "submit" or "transaction was successful" call or action.
 
+1/21/15
+Another idea came up that shouldn't be too hard to add.  When the yes(true() value is received that says , go ahead with the transaction on this card, there's enough emeralds on this card for this transaction,  can we link a "ka-ching" sound file to play.  Or when false is rendered, a warning buzz of some kind?  
+Optional, but it might make a nice audio reinforcement for the cashier and customer alike..
+
 
 
 
