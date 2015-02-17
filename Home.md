@@ -21,6 +21,8 @@ They also noticed a couple things":  It lOOKS LIKE Mollie got carried away and o
 Another idea came up that shouldn't be too hard to add.  When the yes(true() value is received that says , go ahead with the transaction on this card, there's enough emeralds on this card for this transaction,  can we link a "ka-ching" sound file to play.  Or when false is rendered, a warning buzz of some kind?  
 Optional, but it might make a nice audio reinforcement for the cashier and customer alike..
 
+2/17:  I'm thinking for every transaction, the cashier's name( not number) should be linked.  If there are issues, etc, we'll immediately know who to check with.
+
 
 
 
